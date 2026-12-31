@@ -19,7 +19,7 @@ www.youtube.com##ytd-rich-item-renderer[rendered-from-rich-grid] ytm-shorts-lock
 ! Hide shorts button in sidebar
 www.youtube.com##ytd-guide-entry-renderer:has(.ytd-guide-entry-renderer[title="Shorts"])
 ! Tablet resolution
-www.youtube.com##ytd-mini-guide-entry-renderer:has(.ytd-mini-guide-entry-renderer[title="Shorts"])
+www.youtube.com##ytd-mini-guide-entry-renderer:has(a[aria-label="Shorts"])
 
 ! Hide shorts tab on channel pages
 www.youtube.com##yt-tab-shape[tab-title="Shorts"]
